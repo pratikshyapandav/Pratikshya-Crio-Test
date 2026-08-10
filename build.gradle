@@ -76,5 +76,6 @@ tasks.withType(Checkstyle) {
 
 test {
     dependsOn assemble
+    dependsOn checkstyleTest
     mustRunAfter clean
 }
